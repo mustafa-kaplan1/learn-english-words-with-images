@@ -1,0 +1,674 @@
+[
+  {
+    "code": "A1.01",
+    "level": "A1",
+    "title": "Personal Pronouns and the Verb To Be",
+    "learning_content": "Subject pronouns (I, you, he, she, it, we, they). The verb to be (am, is, are) in affirmative, negative, and question forms. Short answers, subject–verb agreement, and basic sentence structure.",
+    "turkish_description": "Kişi zamirlerini ve am/is/are kullanımını öğren. Olumlu, olumsuz ve soru cümleleri kur.",
+    "order": 1
+  },
+  {
+    "code": "A1.02",
+    "level": "A1",
+    "title": "Possessive Adjectives, Possessive Pronouns and Possessive 's",
+    "learning_content": "Possessive adjectives (my, your, his, her, its, our, their) before nouns. Possessive pronouns (mine, yours, his, hers, ours, theirs) replacing noun phrases. The possessive 's for people and animals, including singular names and plural nouns ending in -s. Differences between possessive adjectives, possessive pronouns, and possessive 's.",
+    "turkish_description": "Bir şeyin kime ait olduğunu anlatmak için iyelik sıfatlarını, zamirlerini ve ’s yapısını öğren.",
+    "order": 2
+  },
+  {
+    "code": "A1.03",
+    "level": "A1",
+    "title": "Articles and Singular/Plural Nouns",
+    "learning_content": "Indefinite articles a/an, definite article the, and basic article omission. Singular and plural nouns, regular plural endings (-s, -es), spelling rules, and common irregular plurals. Basic cardinal numbers for counting.",
+    "turkish_description": "a/an, the ve artikelsiz kullanımı öğren. Tekil-çoğul isimleri ve temel sayıları kullan.",
+    "order": 3
+  },
+  {
+    "code": "A1.04",
+    "level": "A1",
+    "title": "Demonstratives and There Is/There Are",
+    "learning_content": "This, that, these, and those for identifying people and things according to distance and number. There is/are in affirmative, negative, and question forms with singular and plural nouns.",
+    "turkish_description": "This, that, these, those ile nesneleri göster. Bir yerde neyin var olduğunu ya da olmadığını anlat.",
+    "order": 4
+  },
+  {
+    "code": "A1.05",
+    "level": "A1",
+    "title": "Present Simple: Affirmative",
+    "learning_content": "Present Simple affirmative sentences for routines, habits, facts, and general truths. Base verb forms, third-person singular -s/-es, spelling changes, and basic time expressions.",
+    "turkish_description": "Günlük rutinlerini, alışkanlıklarını ve genel gerçekleri Present Simple ile anlat.",
+    "order": 5
+  },
+  {
+    "code": "A1.06",
+    "level": "A1",
+    "title": "Present Simple: Negatives and Questions",
+    "learning_content": "Don't and doesn't in negative sentences. Do/does questions, short answers, subject–verb agreement, and the use of the base verb after do/does.",
+    "turkish_description": "Present Simple ile olumsuz ve soru cümleleri kur. Do/does ile kısa cevaplar vermeyi öğren.",
+    "order": 6
+  },
+  {
+    "code": "A1.07",
+    "level": "A1",
+    "title": "Have/Has and Have Got",
+    "learning_content": "Have and has for possession, relationships, and physical characteristics. Affirmative, negative, and question forms using do/does. Have got as a common alternative for possession at a basic level.",
+    "turkish_description": "Sahip olduğun şeyleri, ilişkilerini ve kişisel özelliklerini have/has ve have got ile anlat.",
+    "order": 7
+  },
+  {
+    "code": "A1.08",
+    "level": "A1",
+    "title": "Frequency Adverbs and Preferences",
+    "learning_content": "Always, usually, often, sometimes, rarely, and never. Position of frequency adverbs with be and other verbs. Like, love, hate, and enjoy followed by nouns or gerunds (-ing). Expressing likes, dislikes, and preferences.",
+    "turkish_description": "Bir şeyi ne sıklıkla yaptığını, neleri sevip sevmediğini ve tercihlerini anlat.",
+    "order": 8
+  },
+  {
+    "code": "A1.09",
+    "level": "A1",
+    "title": "Present Continuous",
+    "learning_content": "Present Continuous (am/is/are + verb-ing) for actions happening now and temporary situations. Affirmative, negative, and question forms. Spelling rules for -ing. Basic comparison with Present Simple.",
+    "turkish_description": "Şu anda olan ve geçici durumları Present Continuous ile anlat. Present Simple ile arasındaki farkı öğren.",
+    "order": 9
+  },
+  {
+    "code": "A1.10",
+    "level": "A1",
+    "title": "Can, Imperatives and Let's",
+    "learning_content": "Can/can't for ability, inability, and permission. Questions and short answers with can. Imperatives for commands, instructions, and requests, including negative imperatives. Let's + base verb for suggestions and invitations.",
+    "turkish_description": "Can ile yetenek ve izin ifade et. Emir, rica ve öneri cümleleri kurmayı öğren.",
+    "order": 10
+  },
+  {
+    "code": "A1.11",
+    "level": "A1",
+    "title": "Wh-Questions",
+    "learning_content": "What, where, who, when, why, how, which, and whose in questions with be, do/does, and can. Question word order and common question patterns (how old, how often, what time).",
+    "turkish_description": "What, where, who, when, why ve how gibi soru kelimeleriyle bilgi soruları sor.",
+    "order": 11
+  },
+  {
+    "code": "A1.12",
+    "level": "A1",
+    "title": "Prepositions of Place and Time; Telling the Time",
+    "learning_content": "Prepositions of place (in, on, under, next to, behind, between, in front of) and prepositions of time (in, on, at). Asking and telling the time, days, months, and dates.",
+    "turkish_description": "Bir şeyin nerede ve ne zaman olduğunu anlat. Saat, gün ve tarihleri İngilizce ifade et.",
+    "order": 12
+  },
+  {
+    "code": "A1.13",
+    "level": "A1",
+    "title": "Quantifiers and Basic Connectors",
+    "learning_content": "Countable and uncountable nouns. Some/any, much/many, how much/how many. Basic quantifiers and their use in affirmative, negative, and question forms. And, but, and or for joining words and simple sentences.",
+    "turkish_description": "Miktarları anlat ve miktar hakkında soru sor. And, but ve or ile basit cümleleri birbirine bağla.",
+    "order": 13
+  },
+  {
+    "code": "A1.14",
+    "level": "A1",
+    "title": "Object Pronouns and Basic Sentence Patterns",
+    "learning_content": "Object pronouns (me, you, him, her, it, us, them) after verbs and prepositions. Basic subject–verb–object sentence structure. Differences between subject pronouns and object pronouns.",
+    "turkish_description": "Me, you, him, her gibi nesne zamirlerini kullan. İngilizcede temel cümle dizilimini öğren. ________________________________________ A2 — Elementary",
+    "order": 14
+  },
+  {
+    "code": "A2.01",
+    "level": "A2",
+    "title": "Past Simple: Was/Were",
+    "learning_content": "Was and were for past states, locations, feelings, and descriptions. Affirmative, negative, and question forms. Short answers and subject–verb agreement. There was/there were for describing past existence. Time expressions such as yesterday, last week, and ago.",
+    "turkish_description": "Geçmişteki durumları, yerleri ve özellikleri was/were ile anlat. Geçmişte bir şeyin var olduğunu söyle.",
+    "order": 15
+  },
+  {
+    "code": "A2.02",
+    "level": "A2",
+    "title": "Past Simple: Regular and Irregular Verbs",
+    "learning_content": "Past Simple affirmative sentences with regular verbs ending in -ed and common spelling and pronunciation rules. Irregular past forms of common verbs. Negative sentences with didn't + base verb, yes/no questions with did, short answers, and wh-questions. Past time expressions and completed past actions.",
+    "turkish_description": "Geçmişte tamamlanan olayları düzenli ve düzensiz fiillerle anlat. Did/didn’t ile soru ve olumsuz cümleler kur.",
+    "order": 16
+  },
+  {
+    "code": "A2.03",
+    "level": "A2",
+    "title": "Past Continuous",
+    "learning_content": "Past Continuous (was/were + verb-ing) for actions in progress at a specific past time. Affirmative, negative, and question forms. Spelling rules for -ing and time expressions such as at 8 p.m. yesterday.",
+    "turkish_description": "Geçmişte belirli bir anda devam eden eylemleri Past Continuous ile anlat.",
+    "order": 17
+  },
+  {
+    "code": "A2.04",
+    "level": "A2",
+    "title": "Past Simple vs Past Continuous",
+    "learning_content": "Contrasting Past Simple and Past Continuous to describe interrupted actions, background events, and simultaneous activities. When and while in past time clauses. Sequencing past events and distinguishing completed actions from actions in progress.",
+    "turkish_description": "Geçmişte devam eden bir eylemi, onu kesen olayı ve aynı anda olan eylemleri anlat.",
+    "order": 18
+  },
+  {
+    "code": "A2.05",
+    "level": "A2",
+    "title": "Future: Be Going To and Will",
+    "learning_content": "Be going to for intentions, plans, and predictions based on present evidence. Will/won't for predictions, spontaneous decisions, promises, offers, and basic future statements. Affirmative, negative, and question forms. Differences between planned intentions and spontaneous decisions.",
+    "turkish_description": "Gelecek planlarını ve tahminlerini anlat. Anlık karar, vaat ve tekliflerde will kullan.",
+    "order": 19
+  },
+  {
+    "code": "A2.06",
+    "level": "A2",
+    "title": "Future Arrangements and Future Forms",
+    "learning_content": "Present Continuous for fixed future arrangements. Basic use of the Present Simple for timetables and scheduled events. Comparison of Present Continuous, be going to, and will in future contexts. Time expressions for future events.",
+    "turkish_description": "Kesinleşmiş gelecek planlarını ve programları anlat. Gelecek yapılarının hangi durumda kullanıldığını ayırt et.",
+    "order": 20
+  },
+  {
+    "code": "A2.07",
+    "level": "A2",
+    "title": "Comparative and Superlative Adjectives",
+    "learning_content": "Comparative adjectives with -er and more, spelling rules, and irregular forms such as better and worse. Superlative adjectives with -est and most, including the use of the. Comparisons with than.",
+    "turkish_description": "İnsanları ve nesneleri karşılaştır. Comparative ve superlative yapılarıyla daha iyi, en iyi gibi ifadeler kur.",
+    "order": 21
+  },
+  {
+    "code": "A2.08",
+    "level": "A2",
+    "title": "Equality and Inequality Comparisons",
+    "learning_content": "As...as and not as...as with adjectives and adverbs. As much as and as many as for quantities. Less...than and the least for expressing lower degree or quantity. Common comparative structures in everyday contexts.",
+    "turkish_description": "Eşitlik, eşitsizlik ve daha az olma durumlarını farklı karşılaştırma yapılarıyla anlat.",
+    "order": 22
+  },
+  {
+    "code": "A2.09",
+    "level": "A2",
+    "title": "Modals of Obligation, Prohibition and Advice",
+    "learning_content": "Must/mustn't for obligation and prohibition. Have to/don't have to for external necessity and lack of necessity. Should/shouldn't for advice. Need to and needn't for necessity and absence of necessity. Differences between mustn't and don't have to.",
+    "turkish_description": "Zorunluluk, yasak, gereklilik, gereksizlik ve tavsiye ifade etmeyi öğren.",
+    "order": 23
+  },
+  {
+    "code": "A2.10",
+    "level": "A2",
+    "title": "Could: Past Ability and Polite Requests",
+    "learning_content": "Could and couldn't for general past ability and inability. Could for polite requests and permission. Questions and short answers. Differences between can and could in ability, politeness, and time reference.",
+    "turkish_description": "Geçmişte yapabildiğin veya yapamadığın şeyleri anlat. Could ile daha kibar rica ve izin cümleleri kur.",
+    "order": 24
+  },
+  {
+    "code": "A2.11",
+    "level": "A2",
+    "title": "Wants, Requests and Verb Patterns",
+    "learning_content": "Want to, need to, hope to, decide to, and plan to + infinitive for desires, intentions, and decisions. Would like + noun/to-infinitive for polite requests and offers. Infinitives of purpose (I went there to buy...). Building on A1.08, verbs followed by -ing such as finish, start, and go + -ing for activities.",
+    "turkish_description": "İsteklerini, planlarını ve kararlarını anlat. To-infinitive ve -ing kullanılan temel kalıpları öğren.",
+    "order": 25
+  },
+  {
+    "code": "A2.12",
+    "level": "A2",
+    "title": "Reflexive Pronouns and Adverbs of Manner",
+    "learning_content": "Reflexive pronouns (myself, yourself, himself, etc.) for actions performed on oneself and for emphasis. Adverbs of manner formed with -ly and common irregular forms such as well, fast, and hard. Position of adverbs in sentences.",
+    "turkish_description": "Kendin yaptığın eylemleri ve bir işin nasıl yapıldığını anlatmak için doğru zamir ve zarfları kullan.",
+    "order": 26
+  },
+  {
+    "code": "A2.13",
+    "level": "A2",
+    "title": "Too, Enough and Basic Linking Words",
+    "learning_content": "Too + adjective/adverb, too much/many, adjective/adverb + enough, and enough + noun. Too...to and enough...to structures. Because, so, but, and although for reasons, results, contrast, and concession.",
+    "turkish_description": "Bir şeyin fazla ya da yeterli olduğunu anlat. Because, so, but ve although ile fikirlerini birbirine bağla.",
+    "order": 27
+  },
+  {
+    "code": "A2.14",
+    "level": "A2",
+    "title": "Time Clauses",
+    "learning_content": "Time clauses with when, before, after, while, until, and as soon as. Present Simple in future time clauses (when I arrive, I will call you). Clause order and punctuation. Sequencing events in the past, present, and future.",
+    "turkish_description": "Olayların ne zaman gerçekleştiğini when, before, after, until ve as soon as ile anlat.",
+    "order": 28
+  },
+  {
+    "code": "A2.15",
+    "level": "A2",
+    "title": "Basic Relative Clauses",
+    "learning_content": "Defining relative clauses using who, which, and that to identify people and things. Choosing the correct relative pronoun. Relative pronoun omission where the pronoun is the object, and basic clause order.",
+    "turkish_description": "İnsanları ve nesneleri who, which ve that ile daha ayrıntılı tanımla.",
+    "order": 29
+  },
+  {
+    "code": "A2.16",
+    "level": "A2",
+    "title": "Present Perfect: Basic Usage",
+    "learning_content": "Present Perfect (have/has + past participle) in affirmative, negative, and question forms. Life experiences, recent events, and past actions with present relevance. Regular and irregular past participles, ever and never, and questions about experiences.",
+    "turkish_description": "Hayat deneyimlerini, yeni olmuş olayları ve geçmişte başlayıp bugünle bağlantısı olan durumları anlat.",
+    "order": 30
+  },
+  {
+    "code": "A2.17",
+    "level": "A2",
+    "title": "Present Perfect vs Past Simple",
+    "learning_content": "Differences between Present Perfect and Past Simple. Finished and unfinished time periods, specific past times, and present relevance. Use of just, already, and yet in Present Perfect statements, negatives, and questions. Past Simple with definite time expressions.",
+    "turkish_description": "Present Perfect ve Past Simple arasındaki farkı öğren. Geçmiş olaylardan bahsederken doğru zamanı seç.",
+    "order": 31
+  },
+  {
+    "code": "A2.18",
+    "level": "A2",
+    "title": "For and Since: Expressing Duration",
+    "learning_content": "For + period of time and since + starting point with Present Perfect. How long questions and statements about situations continuing from the past to the present. Basic duration expressions and common mistakes involving for and since.",
+    "turkish_description": "Geçmişte başlayıp hâlâ devam eden bir durumun ne kadar süredir sürdüğünü anlat.",
+    "order": 32
+  },
+  {
+    "code": "A2.19",
+    "level": "A2",
+    "title": "May, Might and Could: Possibility",
+    "learning_content": "May, might, and could for present and future possibility. Affirmative and negative forms, degrees of uncertainty, and basic distinctions between possibility and certainty. Will versus may/might in predictions.",
+    "turkish_description": "Şimdiki ve gelecekteki olasılıkları, belirsizlikleri ve tahminleri may, might ve could ile anlat.",
+    "order": 33
+  },
+  {
+    "code": "A2.20",
+    "level": "A2",
+    "title": "Basic Phrasal Verbs",
+    "learning_content": "High-frequency phrasal verbs used in daily life (get up, turn on/off, look for, put on, take off, come back, go out, sit down). Verb + particle word order with nouns. Literal meanings and simple everyday contexts.",
+    "turkish_description": "Günlük konuşmalarda sık kullanılan phrasal verb’leri öğren ve cümle içinde doğru kullan. ________________________________________ B1 — Intermediate",
+    "order": 34
+  },
+  {
+    "code": "B1.01",
+    "level": "B1",
+    "title": "Present Perfect Continuous",
+    "learning_content": "Present Perfect Continuous (have/has been + verb-ing) for ongoing activities that started in the past and continue into the present, and for recent activities with visible results. Affirmative, negative, and question forms. Duration expressions with for and since.",
+    "turkish_description": "Geçmişte başlayıp hâlâ devam eden veya yeni biten eylemleri süre ve süreç vurgusuyla anlat.",
+    "order": 35
+  },
+  {
+    "code": "B1.02",
+    "level": "B1",
+    "title": "Present Perfect vs Present Perfect Continuous",
+    "learning_content": "Differences between Present Perfect and Present Perfect Continuous in completed results, ongoing activities, duration, and repeated actions. Stative verbs and their usual avoidance in continuous forms. Verbs that can be used in both forms with differences in meaning or emphasis.",
+    "turkish_description": "Present Perfect ile Present Perfect Continuous arasındaki anlam farkını öğren. Sonuç mu, süreç mi vurguladığını ayırt et.",
+    "order": 36
+  },
+  {
+    "code": "B1.03",
+    "level": "B1",
+    "title": "Past Perfect",
+    "learning_content": "Past Perfect (had + past participle) for actions completed before another past event or reference point. Affirmative, negative, and question forms. Sequencing past events and contrasting Past Perfect with Past Simple.",
+    "turkish_description": "Geçmişteki başka bir olaydan daha önce gerçekleşen eylemleri Past Perfect ile anlat.",
+    "order": 37
+  },
+  {
+    "code": "B1.04",
+    "level": "B1",
+    "title": "Past Perfect Continuous",
+    "learning_content": "Past Perfect Continuous (had been + verb-ing) for activities and duration before a past reference point. Affirmative, negative, and question forms. Contrasting Past Perfect and Past Perfect Continuous in terms of completion, duration, and ongoing activity.",
+    "turkish_description": "Geçmişte başka bir olaydan önce bir eylemin ne kadar süredir devam ettiğini anlat.",
+    "order": 38
+  },
+  {
+    "code": "B1.05",
+    "level": "B1",
+    "title": "Used To, Be Used To and Get Used To",
+    "learning_content": "Used to + base verb for past habits and states that no longer exist. Be used to + noun/gerund for familiarity with a situation. Get used to + noun/gerund for the process of becoming accustomed to something. Tense variations and negative/question forms.",
+    "turkish_description": "Geçmişteki alışkanlıkları, alışık olduğun durumları ve yeni bir şeye alışma sürecini anlat.",
+    "order": 39
+  },
+  {
+    "code": "B1.06",
+    "level": "B1",
+    "title": "Zero, First and Second Conditionals",
+    "learning_content": "Zero Conditional for general truths and predictable results. First Conditional for real future possibilities. Second Conditional for hypothetical or unlikely present and future situations. If-clauses, main clauses, modal alternatives, and variations in clause order.",
+    "turkish_description": "Genel gerçekleri, gerçekçi gelecek ihtimallerini ve varsayımsal durumları if cümleleriyle anlat.",
+    "order": 40
+  },
+  {
+    "code": "B1.07",
+    "level": "B1",
+    "title": "Conditional Expressions and Wish",
+    "learning_content": "Unless, as long as, and provided that for conditions and restrictions. Wish + Past Simple for unreal present situations and dissatisfaction. Differences between if and wish, and common conditional sentence variations.",
+    "turkish_description": "Unless, as long as ve provided that ile koşullar kur. Wish ile gerçekleşmeyen durumlar hakkındaki dileklerini anlat.",
+    "order": 41
+  },
+  {
+    "code": "B1.08",
+    "level": "B1",
+    "title": "Passive Voice: Basic and Extended Tenses",
+    "learning_content": "Passive Voice with be + past participle in Present Simple, Past Simple, Present Continuous, Past Continuous, Present Perfect, and future forms. Transforming active sentences into passive ones while preserving tense. By-phrases and passive sentences without an explicitly stated agent.",
+    "turkish_description": "Etken cümleleri farklı zamanlarda edilgen cümlelere dönüştür. Olayı yapan kişiden çok eylem ve sonuç üzerinde dur.",
+    "order": 42
+  },
+  {
+    "code": "B1.09",
+    "level": "B1",
+    "title": "Reported Speech: Statements",
+    "learning_content": "Reporting statements with say and tell. Tense backshifting, changes to pronouns and time/place expressions, and reporting verbs in basic contexts. Direct and indirect speech comparisons, including situations where backshifting is unnecessary.",
+    "turkish_description": "Birinin söylediği şeyleri dolaylı anlatımla aktar. Zaman, kişi, yer ve diğer ifadelerdeki değişiklikleri öğren.",
+    "order": 43
+  },
+  {
+    "code": "B1.10",
+    "level": "B1",
+    "title": "Reported Speech: Questions and Commands",
+    "learning_content": "Reporting yes/no and wh-questions using if/whether and statement word order. Reporting commands, requests, and instructions with tell/ask + object + to-infinitive or not to-infinitive. Reporting questions and commands in different tenses and contexts.",
+    "turkish_description": "Birinin sorularını, emirlerini, talimatlarını ve isteklerini dolaylı anlatımla aktar.",
+    "order": 44
+  },
+  {
+    "code": "B1.11",
+    "level": "B1",
+    "title": "Relative Clauses: Defining and Non-Defining",
+    "learning_content": "Defining and non-defining relative clauses with who, which, that, whose, and where. Commas and the difference between essential and additional information. Relative pronoun omission in defining clauses. Prepositions at the end of relative clauses in everyday English.",
+    "turkish_description": "İnsanları ve nesneleri gerekli veya ek bilgilerle tanımla. Defining ve non-defining relative clause farkını öğren.",
+    "order": 45
+  },
+  {
+    "code": "B1.12",
+    "level": "B1",
+    "title": "Gerund and Infinitive Patterns",
+    "learning_content": "Verbs followed by gerunds (enjoy, avoid, suggest, consider, admit, keep) or to-infinitives (manage, refuse, afford, promise, seem, agree). Verbs followed by both forms with changes in meaning, such as stop, remember, forget, and try. Verb + object + to-infinitive (want, tell, ask, allow someone to do).",
+    "turkish_description": "Bazı fiillerden sonra gerund, bazılarından sonra infinitive kullan. İki yapının anlamı değiştirdiği durumları öğren.",
+    "order": 46
+  },
+  {
+    "code": "B1.13",
+    "level": "B1",
+    "title": "Modal Deduction: Present and Future",
+    "learning_content": "Building on A2.19, must and can't for logical deduction, alongside might, may, and could, about present and future situations. Deduction with continuous forms (must be working, might be sleeping). Differences between certainty, probability, possibility, and impossibility.",
+    "turkish_description": "Bir durum hakkında ne kadar emin olduğunu ve ne düşündüğünü must, can’t, might, may ve could ile anlat.",
+    "order": 47
+  },
+  {
+    "code": "B1.14",
+    "level": "B1",
+    "title": "Obligation, Advice and Expectations",
+    "learning_content": "Ought to, be supposed to, and had better for advice, expectations, and strong recommendations. Be allowed to and be permitted to for permission and rules. Past obligation and permission with had to, didn't have to, was allowed to, and wasn't supposed to. Differences from must, have to, and should.",
+    "turkish_description": "Beklenti, kural, izin ve güçlü tavsiye ifade et. Geçmişteki zorunluluk ve izinlerden de bahset.",
+    "order": 48
+  },
+  {
+    "code": "B1.15",
+    "level": "B1",
+    "title": "Question Tags",
+    "learning_content": "Question tags with affirmative and negative statements. Auxiliary selection according to tense and modal verb, special forms with be and have, and tags with imperative sentences and Let's. Rising and falling intonation and their communicative functions.",
+    "turkish_description": "Cümlelerin sonuna question tag ekleyerek onay, doğrulama veya tepki iste.",
+    "order": 49
+  },
+  {
+    "code": "B1.16",
+    "level": "B1",
+    "title": "Agreement and Alternative Structures",
+    "learning_content": "Both, either, and neither in affirmative statements, alternatives, and agreement. So/neither + auxiliary + subject structures. Either...or and neither...nor, subject–verb agreement, and common patterns for expressing shared opinions or contrasting alternatives.",
+    "turkish_description": "Ortak görüşleri, benzerlikleri ve iki seçenek arasındaki farkları both, either, neither ve ilgili yapılarla anlat.",
+    "order": 50
+  },
+  {
+    "code": "B1.17",
+    "level": "B1",
+    "title": "Degree: So, Such, Too and Enough",
+    "learning_content": "So and such for emphasis and degree (so tired, such a long day, so much, such a lot). Too and enough in more complex sentences, including result clauses with so...that and such...that. Differences in grammatical structure and meaning.",
+    "turkish_description": "So, such, too ve enough ile derece, aşırılık ve yeterlilik ifade et. Sonuç cümleleri kur.",
+    "order": 51
+  },
+  {
+    "code": "B1.18",
+    "level": "B1",
+    "title": "Contrast and Concession",
+    "learning_content": "Despite and in spite of + noun/gerund, although and even though + clause, however and nevertheless as sentence connectors, and but/yet for contrast. Differences in grammatical structure, punctuation, and meaning.",
+    "turkish_description": "Despite, although, however gibi yapılarla karşıtlık ve beklenmeyen durumları anlat.",
+    "order": 52
+  },
+  {
+    "code": "B1.19",
+    "level": "B1",
+    "title": "Phrasal Verbs in Context",
+    "learning_content": "Common phrasal verbs and their meanings in everyday contexts. Separable and inseparable phrasal verbs, transitive and intransitive patterns, pronoun placement, and differences between literal and idiomatic meanings.",
+    "turkish_description": "Yaygın phrasal verb’leri cümle içinde kullan. Ayrılabilen ve ayrılamayan yapıları ayırt et.",
+    "order": 53
+  },
+  {
+    "code": "B1.20",
+    "level": "B1",
+    "title": "Dependent Prepositions",
+    "learning_content": "Verb + preposition (depend on, listen to, wait for, belong to), adjective + preposition (interested in, good at, afraid of, keen on), and noun + preposition (reason for, solution to). Prepositions followed by gerunds. Common differences between English and Turkish preposition use.",
+    "turkish_description": "Bazı fiil, sıfat ve isimlerle birlikte hangi edatların kullanıldığını öğren: depend on, interested in gibi.",
+    "order": 54
+  },
+  {
+    "code": "B1.21",
+    "level": "B1",
+    "title": "Word Order and Adverb Placement",
+    "learning_content": "Standard word order in statements, questions, and negatives. Position of adverbs of manner, place, time, frequency, and degree. Order of multiple adverbials in a sentence. Position of objects and indirect objects (give someone something / give something to someone).",
+    "turkish_description": "İngilizcede kelimelerin ve zarfların cümledeki yerini öğren. Türkçeden farklı cümle dizilimlerine alış. ________________________________________ B2 — Upper-Intermediate",
+    "order": 55
+  },
+  {
+    "code": "B2.01",
+    "level": "B2",
+    "title": "Third Conditional",
+    "learning_content": "Third Conditional (if + Past Perfect, would have + past participle) for unreal past situations and their imagined results. Negative forms, modal alternatives such as could have and might have, and variations in clause order.",
+    "turkish_description": "Geçmişte gerçekleşmemiş olayları ve bunların gerçekleşmemiş sonuçlarını Third Conditional ile anlat.",
+    "order": 56
+  },
+  {
+    "code": "B2.02",
+    "level": "B2",
+    "title": "Mixed Conditionals",
+    "learning_content": "Mixed Conditionals combining past conditions with present results and present conditions with past results. Tense combinations, modal alternatives, implied results, and differences between Third and Second Conditionals.",
+    "turkish_description": "Geçmişteki bir koşulun bugünkü sonucunu veya bugünkü bir koşulun geçmişteki sonucunu anlat.",
+    "order": 57
+  },
+  {
+    "code": "B2.03",
+    "level": "B2",
+    "title": "Wish and If Only: Past Regrets",
+    "learning_content": "Wish and if only + Past Perfect for past regrets and unreal past situations. Wish/if only + would for annoyance and desired changes in other people's behavior. Differences between wishes about the present, past regrets, and future complaints.",
+    "turkish_description": "Geçmişte yaptıklarınla ilgili pişmanlıklarını, gerçekleşmeyen dileklerini ve başkalarının davranışlarıyla ilgili şikâyetlerini anlat.",
+    "order": 58
+  },
+  {
+    "code": "B2.04",
+    "level": "B2",
+    "title": "Would Rather and Preferences",
+    "learning_content": "Would rather + base verb for personal preferences. Would rather + subject + Past Simple for preferences about another person's actions, and would rather have + past participle for past preferences. It's (high) time + Past Simple. Would prefer and prefer...to compared with would rather.",
+    "turkish_description": "Kendi tercihlerini, başkalarının ne yapmasını istediğini ve artık zamanı gelmiş durumları farklı yapılarla anlat.",
+    "order": 59
+  },
+  {
+    "code": "B2.05",
+    "level": "B2",
+    "title": "Causative Structures",
+    "learning_content": "Have/get + object + past participle for services and actions done by others (have my car repaired, get my hair cut). Have + person + base verb and get + person + to-infinitive. Causative forms in different tenses, and the difference between causative and experience meanings (had my wallet stolen). Make, let, and allow patterns.",
+    "turkish_description": "Bir işi kendin yapmak yerine başkasına yaptırmayı veya başına gelen bir olayı causative yapılarla anlat.",
+    "order": 60
+  },
+  {
+    "code": "B2.06",
+    "level": "B2",
+    "title": "Advanced Passive Voice",
+    "learning_content": "Passive constructions with modal verbs, perfect forms, continuous forms, infinitives, and gerunds. Passive reporting structures with different tenses and modals. Impersonal and personal reporting structures, including It is believed that..., He is believed to..., and He is believed to have....",
+    "turkish_description": "Karmaşık zamanlarda edilgen yapılar kur. Duyumları, iddiaları ve genel kabul gören bilgileri aktar.",
+    "order": 61
+  },
+  {
+    "code": "B2.07",
+    "level": "B2",
+    "title": "Advanced Reported Speech",
+    "learning_content": "Advanced reporting verbs such as suggest, recommend, deny, admit, accuse, apologize, insist, and warn. Verb patterns with gerunds, infinitives, and that-clauses. Reporting advice, suggestions, accusations, promises, and opinions while preserving intended meaning.",
+    "turkish_description": "Suggest, recommend, deny, admit, warn gibi reporting verb’lerle tavsiye, öneri, itiraf ve uyarıları aktar.",
+    "order": 62
+  },
+  {
+    "code": "B2.08",
+    "level": "B2",
+    "title": "Basic Inversion and Emphasis",
+    "learning_content": "Inversion after common negative and restrictive adverbs such as never, rarely, seldom, hardly...when, and not only...but also. Emphatic do/did for contrast and correction. Simple fronting for emphasis. (More formal and literary inversion is covered in C1.01.)",
+    "turkish_description": "Never, rarely, not only gibi ifadelerle devrik yapılar kur. Emphatic do/did ile cümlede vurgu yap.",
+    "order": 63
+  },
+  {
+    "code": "B2.09",
+    "level": "B2",
+    "title": "Participle Clauses and Reduced Relative Clauses",
+    "learning_content": "Present and past participle clauses (-ing and -ed forms) for time, reason, condition, concession, and accompanying actions. Perfect participle clauses (having + past participle). Reduced relative clauses and their relationship to full relative clauses. Subject reference and avoiding dangling modifiers.",
+    "turkish_description": "Uzun yan cümleleri participle yapılarıyla kısalt. Neden, zaman ve eşzamanlılık ilişkilerini daha kısa cümlelerle anlat.",
+    "order": 64
+  },
+  {
+    "code": "B2.10",
+    "level": "B2",
+    "title": "Advanced Relative Clauses",
+    "learning_content": "Relative clauses with preposition + whom/which (in which, to whom), and quantifier + of which/whom (some of whom, all of which). Sentential relative clauses with which referring to a whole idea. Whose with complex antecedents, when and where in formal use, and formal relative structures.",
+    "turkish_description": "Edatlı relative clause’lar ve sentential which gibi yapılarla daha ayrıntılı ve resmî tanımlamalar yap.",
+    "order": 65
+  },
+  {
+    "code": "B2.11",
+    "level": "B2",
+    "title": "Noun Clauses",
+    "learning_content": "Noun clauses introduced by that, whether, if, and wh-words. Noun clauses as subjects, objects, and subject complements. Embedded questions, indirect questions, and differences between direct and indirect question word order.",
+    "turkish_description": "Noun clause ve gömülü soruları cümlede özne, nesne veya tamamlayıcı olarak kullan.",
+    "order": 66
+  },
+  {
+    "code": "B2.12",
+    "level": "B2",
+    "title": "Advanced Modals and Modal Perfects",
+    "learning_content": "Must have, might have, may have, could have, can't have, should have, ought to have, and would have. Past deduction, criticism, regret, expectation, possibility, and missed opportunities. Differences between certainty, probability, obligation, and hypothetical meaning.",
+    "turkish_description": "Geçmiş olaylar hakkında çıkarım, pişmanlık, eleştiri ve gerçekleşmemiş fırsatları modal perfect yapılarıyla anlat.",
+    "order": 67
+  },
+  {
+    "code": "B2.13",
+    "level": "B2",
+    "title": "Future Continuous",
+    "learning_content": "Future Continuous (will be + verb-ing) for actions in progress at a specific future time, expected future activities, and polite questions about plans. Affirmative, negative, and question forms. Contrasts with will and Present Continuous.",
+    "turkish_description": "Gelecekte belirli bir anda devam ediyor olacak eylemleri anlat. Gelecekle ilgili daha nazik sorular sor.",
+    "order": 68
+  },
+  {
+    "code": "B2.14",
+    "level": "B2",
+    "title": "Future Perfect and Future Perfect Continuous",
+    "learning_content": "Future Perfect (will have + past participle) for actions completed before a future point. Future Perfect Continuous (will have been + verb-ing) for duration up to a future reference point. Time expressions, deadlines, and differences between completion and duration.",
+    "turkish_description": "Gelecekte belirli bir zamana kadar tamamlanmış veya ne kadar süredir devam ediyor olacak eylemleri anlat.",
+    "order": 69
+  },
+  {
+    "code": "B2.15",
+    "level": "B2",
+    "title": "Advanced Future Forms",
+    "learning_content": "Advanced uses of will, be going to, Present Continuous, Present Simple, and be about to / be due to / be to. Future arrangements, predictions, schedules, assumptions, and expected activities. Comparing all future forms, including Future Continuous and Future Perfect, in terms of certainty, intention, arrangement, and emphasis.",
+    "turkish_description": "Will, going to, Present Continuous ve diğer gelecek yapılarını niyet, tahmin, program ve kesinlik açısından ayırt et.",
+    "order": 70
+  },
+  {
+    "code": "B2.16",
+    "level": "B2",
+    "title": "Advanced Gerund and Infinitive Patterns",
+    "learning_content": "Passive and perfect forms of gerunds and infinitives (being told, to have finished, to be seen). Verb + object + infinitive (advise, persuade, force, expect, enable). Verbs followed by gerund or infinitive with subtle meaning differences (regret, mean, go on, prefer, like). Need doing vs need to be done, and infinitives after adjectives and nouns.",
+    "turkish_description": "Gerund ve infinitive’in ileri düzey biçimlerini öğren. Fiil kalıplarındaki ince anlam farklarını ayırt et.",
+    "order": 71
+  },
+  {
+    "code": "B2.17",
+    "level": "B2",
+    "title": "Advanced Linking Words and Concession",
+    "learning_content": "Concession and contrast clauses with whereas, while, notwithstanding, nevertheless, and nonetheless. Linking expressions for consequence, addition, clarification, and argument structure (therefore, moreover, consequently, in addition). Differences in clause structure, punctuation, and register.",
+    "turkish_description": "İleri bağlaçlarla karmaşık fikirleri birbirine bağla. Karşıtlık, sonuç, ekleme ve açıklama ilişkileri kur.",
+    "order": 72
+  },
+  {
+    "code": "B2.18",
+    "level": "B2",
+    "title": "Ellipsis and Substitution",
+    "learning_content": "Ellipsis in coordinated and subordinate clauses, auxiliary substitution, and pro-forms such as so, not, one, and do so. Avoiding repetition while preserving grammatical clarity. Common structures in formal and informal communication.",
+    "turkish_description": "Gereksiz tekrarları azaltmak için ellipsis ve substitution kullan. Cümlelerini daha akıcı hâle getir.",
+    "order": 73
+  },
+  {
+    "code": "B2.19",
+    "level": "B2",
+    "title": "Advanced Comparison Structures",
+    "learning_content": "The more..., the more... structures, comparative correlatives, no less than, far/much + comparative, and increasingly/decreasingly. Comparisons involving degree, quantity, proportion, and change over time.",
+    "turkish_description": "The more..., the more... gibi yapılarla karmaşık karşılaştırmalar ve orantılı değişimler anlat.",
+    "order": 74
+  },
+  {
+    "code": "B2.20",
+    "level": "B2",
+    "title": "Advanced Determiners and Quantifiers",
+    "learning_content": "All, both, either, neither, each, every, few, a few, little, a little, fewer, less, several, plenty of, and a great deal of. Quantifier position, countability, subject–verb agreement, and differences in meaning and emphasis.",
+    "turkish_description": "Miktar belirten yapıları ileri düzeyde kullan. Sayılabilen ve sayılamayan isimlerle aralarındaki anlam farklarını öğren.",
+    "order": 75
+  },
+  {
+    "code": "B2.21",
+    "level": "B2",
+    "title": "Articles in Depth",
+    "learning_content": "Generic and specific reference with a/an, the, and zero article. Article use with uncountable and plural nouns, geographical names, institutions (in hospital / in the hospital), and abstract nouns. Second mention, unique reference, and common article errors made by Turkish speakers.",
+    "turkish_description": "a/an, the ve artikelsiz kullanımı ayrıntılı şekilde öğren. Türkçe konuşanların sık yaptığı article hatalarını fark et. ________________________________________ C1 — Advanced",
+    "order": 76
+  },
+  {
+    "code": "C1.01",
+    "level": "C1",
+    "title": "Advanced Inversion and Fronting",
+    "learning_content": "Inversion after negative and restrictive expressions such as no sooner...than, not until, under no circumstances, on no account, little did, only when/after/if, and in no way. Inversion with so/such and in literary or locative structures (here comes, on the wall hung). Fronting of objects, complements, and adverbials to change emphasis and information flow. Formal and literary usage and differences from standard word order.",
+    "turkish_description": "İleri düzey devrik ve öne alma yapılarıyla cümlede vurgu ve bilgi akışını değiştir. Resmî ve edebî kullanımları öğren.",
+    "order": 77
+  },
+  {
+    "code": "C1.02",
+    "level": "C1",
+    "title": "Cleft Sentences and Information Structure",
+    "learning_content": "It-cleft (it was...that/who) and wh-cleft (what I need is...) constructions, including all-, the thing/person that-, and the reason why-clauses. Reversed and pseudo-cleft structures for highlighting specific information. Given and new information, focus, contrastive emphasis, and differences between alternative sentence structures.",
+    "turkish_description": "Cleft cümleleriyle belirli bir bilgiyi öne çıkar. Bilinen ve yeni bilgiyi cümlede nasıl sunacağını öğren.",
+    "order": 78
+  },
+  {
+    "code": "C1.03",
+    "level": "C1",
+    "title": "Subjunctive and Advanced Conditional Structures",
+    "learning_content": "Mandative subjunctive (that + subject + base verb) and formal should after expressions of demand, recommendation, urgency, and necessity. The were-subjunctive (if I were, as if he were). Inverted conditionals (had I known, should you need, were it not for), but for, otherwise, supposing, and implied conditionals. Conditional meaning without if, including were to and modal alternatives.",
+    "turkish_description": "Subjunctive ve ileri koşul yapılarıyla gereklilikleri, varsayımları ve açıkça söylenmeyen koşulları ifade et.",
+    "order": 79
+  },
+  {
+    "code": "C1.04",
+    "level": "C1",
+    "title": "Absolute Constructions and Advanced Participle Structures",
+    "learning_content": "Absolute constructions with their own subject, such as weather permitting and all things considered. With + object + participle (with the lights off). Complex and nested reduced clauses, and participle clauses in formal, academic, and literary style. Building on B2.09, using participle structures to compress multiple pieces of information into a single sentence.",
+    "turkish_description": "Absolute construction ve karmaşık participle yapılarıyla birden fazla bilgiyi tek, akıcı bir cümlede birleştir.",
+    "order": 80
+  },
+  {
+    "code": "C1.05",
+    "level": "C1",
+    "title": "Nominalisation and Complex Noun Phrases",
+    "learning_content": "Converting verbs and adjectives into nouns through nominalisation. Complex noun phrases with multiple premodifiers, postmodifiers, and embedded relative/prepositional phrases. Academic and formal noun structures, noun compounds, and changes in sentence focus and style.",
+    "turkish_description": "Fiil ve sıfatları isimleştir. Akademik ve profesyonel İngilizcede karmaşık isim öbekleri kur.",
+    "order": 81
+  },
+  {
+    "code": "C1.06",
+    "level": "C1",
+    "title": "Advanced Hedging, Stance and Modality",
+    "learning_content": "Hedging with seem, appear, tend to, be likely to, arguably, and modal expressions. Expressing degrees of certainty, probability, obligation, and personal stance. Distinguishing objective statements from cautious interpretations and adjusting the strength of claims according to context.",
+    "turkish_description": "Bir şeyden ne kadar emin olduğunu ve kendi tutumunu hassas biçimde ifade et. İddialarını gerektiğinde yumuşat.",
+    "order": 82
+  },
+  {
+    "code": "C1.07",
+    "level": "C1",
+    "title": "Discourse Markers, Cohesion and Reference",
+    "learning_content": "Discourse markers for sequencing, concession, reformulation, clarification, and argument structure. Cohesive devices in extended discourse: reference (this, that, the former/the latter), lexical cohesion, synonymy, and signposting. Managing topic shifts, emphasis, and paragraph-level flow in spoken and written texts.",
+    "turkish_description": "Discourse marker ve bağdaşıklık araçlarıyla uzun konuşma ve metinlerde fikirlerin akışını düzenle.",
+    "order": 83
+  },
+  {
+    "code": "C1.08",
+    "level": "C1",
+    "title": "Register, Parallel Structures and Precise Reformulation",
+    "learning_content": "Formal, informal, academic, and professional sentence construction. Parallel structures in lists, comparisons, and coordinated clauses. Reformulating ambiguous or imprecise sentences while preserving intended meaning. Register-sensitive vocabulary and grammar, emphasis, and stylistic consistency.",
+    "turkish_description": "Resmî, gündelik, akademik ve profesyonel dil arasında geçiş yap. Daha açık, tutarlı ve kesin cümleler kur.",
+    "order": 84
+  }
+]

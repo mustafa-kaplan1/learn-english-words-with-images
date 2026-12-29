@@ -20,11 +20,11 @@ class RegisterStep1View(APIView):
         if not email:
             return Response({"detail": "E-posta zorunludur."}, status=400)
 
-        if User.objects.filter(email=email, is_verified=True).exists():
+        # Bu uç herkese açık: mevcut hesaplar doğrulanmamış olsa bile burada silinmemeli.
+        if User.objects.filter(email__iexact=email).exists():
             return Response({"detail": "Bu e-posta zaten kayıtlı."}, status=400)
 
-        # Eski doğrulanmamış kayıtları temizle
-        User.objects.filter(email=email, is_verified=False).delete()
+        # Eski doğrulama taleplerini temizle
         EmailVerification.objects.filter(email=email).delete()
 
         # Yeni doğrulama token'ı oluştur
@@ -116,6 +116,9 @@ class RegisterStep3View(APIView):
 
         if len(password) < 8:
             return Response({"detail": "Şifre en az 8 karakter olmalı."}, status=400)
+
+        if User.objects.filter(email__iexact=verification.email).exists():
+            return Response({"detail": "Bu e-posta zaten kayıtlı."}, status=400)
 
         user = User.objects.create_user(
             email=verification.email,
