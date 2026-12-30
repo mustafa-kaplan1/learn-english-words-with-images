@@ -20,6 +20,7 @@ class Command(BaseCommand):
 
         total_created = 0
         total_existing = 0
+        total_updated = 0
 
         for file_name in files:
             file_path = os.path.join(fixtures_dir, file_name)
@@ -56,6 +57,13 @@ class Command(BaseCommand):
                         },
                     )
 
+                    # Yeni alternatifleri ekle; admin panelinden eklenenler korunur
+                    missing = [a for a in alts if a not in question.alternatives]
+                    if missing:
+                        question.alternatives = question.alternatives + missing
+                        question.save(update_fields=["alternatives"])
+                        total_updated += 1
+
                     if not question.topics.filter(id=topic.id).exists():
                         question.topics.add(topic)
 
@@ -66,7 +74,8 @@ class Command(BaseCommand):
 
         self.stdout.write(
             self.style.SUCCESS(
-                f"Soru yükleme tamamlandı! Yeni eklenen: {total_created}, Mevcut olan: {total_existing}"
+                f"Soru yükleme tamamlandı! Yeni eklenen: {total_created}, Mevcut olan: {total_existing}, "
+                f"Alternatifi güncellenen: {total_updated}"
             )
         )
 

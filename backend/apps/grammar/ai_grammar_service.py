@@ -29,13 +29,20 @@ def get_genai_client() -> genai.Client:
 # ---------------------------------------------------------------------------
 # Contractions (Kisaltmalar) ve Normalizasyon
 # ---------------------------------------------------------------------------
+# "s" (is/has) ve "d" (would/had) belirsizdir; hangi anlam oldugu _same_answer'da cozulur
 CONTRACTION_MAP = {
     "i'm": "i am", "im": "i am",
     "you're": "you are", "youre": "you are",
-    "he's": "he is", "hes": "he is",
-    "she's": "she is", "shes": "she is",
-    "it's": "it is",  # "its" bilerek yok: iyelik sifati
+    "he's": "he s", "hes": "he is",
+    "she's": "she s", "shes": "she is",
+    "it's": "it s",  # "its" bilerek yok: iyelik sifati
     "we're": "we are",
+    "that's": "that s", "there's": "there s", "here's": "here s",
+    "what's": "what s", "who's": "who s", "where's": "where s",
+    "when's": "when s", "how's": "how s",
+    "i've": "i have", "you've": "you have", "we've": "we have", "they've": "they have",
+    "i'll": "i will", "you'll": "you will", "he'll": "he will", "she'll": "she will",
+    "it'll": "it will", "we'll": "we will", "they'll": "they will",
     "they're": "they are", "theyre": "they are",
     "isn't": "is not", "isnt": "is not",
     "aren't": "are not", "arent": "are not",
@@ -52,6 +59,11 @@ CONTRACTION_MAP = {
     "won't": "will not", "wont": "will not",
     "wouldn't": "would not", "wouldnt": "would not",
     "shouldn't": "should not", "shouldnt": "should not",
+    "mustn't": "must not", "needn't": "need not", "mightn't": "might not",
+    "should've": "should have", "could've": "could have", "would've": "would have",
+    "might've": "might have", "must've": "must have",
+    "i'd": "i d", "you'd": "you d", "he'd": "he d", "she'd": "she d",
+    "it'd": "it d", "we'd": "we d", "they'd": "they d",
     "let's": "let us",  # "lets" bilerek yok: "let" fiilinin cekimi
 }
 
@@ -75,6 +87,23 @@ def _normalize(text: str) -> str:
     return text
 
 
+_HAS_CONTEXT = r"(?= (?:been|got|gone|done|had|just|already|never|not|\w+e[dn])\b)"
+
+
+def _contraction_pattern(text: str) -> str:
+    """Normalize metindeki "s" ve "d" kisaltmalarini olasi acilimlariyla eslestiren regex."""
+    text = re.sub(r"\bs\b", lambda _: rf"(?:s|is|has{_HAS_CONTEXT})", text)
+    return re.sub(r"\bd\b", "(?:d|would|had)", text)
+
+
+def _same_answer(a: str, b: str) -> bool:
+    return (
+        a == b
+        or re.fullmatch(_contraction_pattern(a), b) is not None
+        or re.fullmatch(_contraction_pattern(b), a) is not None
+    )
+
+
 def _local_evaluate(user_translation: str, reference_translation: str) -> Optional[Dict[str, Any]]:
     """
     Lokal kontrol: normalizasyon sonrasi tam eslesme -> Dogru, aksi halde None.
@@ -87,7 +116,7 @@ def _local_evaluate(user_translation: str, reference_translation: str) -> Option
     if not norm_user:
         return None
 
-    if norm_user == norm_ref:
+    if _same_answer(norm_user, norm_ref):
         return {
             "result": "correct",
             "score_delta": 1,
