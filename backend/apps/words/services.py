@@ -14,6 +14,12 @@ SESSION_SIZE = 32
 LEVEL_SCORES = {"A1": 1, "A2": 2, "B1": 3, "B2": 4, "C1": 5, "C2": 6}
 
 
+def get_allowed_levels(user_level):
+    """Kullanıcının seviyesi, altındakiler ve en fazla bir üst seviye."""
+    max_score = LEVEL_SCORES.get(user_level, 3) + 1
+    return [level for level, score in LEVEL_SCORES.items() if score <= max_score]
+
+
 def get_session_words(user):
     from apps.users.models import UserSettings
 
@@ -22,16 +28,19 @@ def get_session_words(user):
 
     per_group = session_size // 4  # her grup %25
 
+    # Oturuma yalnızca bu seviyelerdeki kelimeler girebilir (daha önce görülenler dahil)
+    allowed_words = Word.objects.filter(level__in=get_allowed_levels(settings_obj.level))
+
     user_words = UserWord.objects.filter(user=user).select_related("word")
     scored = {uw.word_id: uw.score for uw in user_words}
 
     # Bilmediğim: score <= 0 (ve score != yeni, yani kaydı var)
     g_unknown_ids = [wid for wid, s in scored.items() if s <= 0]
-    g_unknown = list(Word.objects.filter(id__in=g_unknown_ids))[:per_group]
+    g_unknown = list(allowed_words.filter(id__in=g_unknown_ids).order_by("?")[:per_group])
 
     # Öğrendiğim: 1-5
     g_learning_uw = (
-        UserWord.objects.filter(user=user, score__gte=1, score__lte=5)
+        UserWord.objects.filter(user=user, word__in=allowed_words, score__gte=1, score__lte=5)
         .order_by("score")
         .select_related("word")[:per_group]
     )
@@ -39,7 +48,7 @@ def get_session_words(user):
 
     # İyi bildiğim: 6-9
     g_good_uw = (
-        UserWord.objects.filter(user=user, score__gte=6, score__lte=9)
+        UserWord.objects.filter(user=user, word__in=allowed_words, score__gte=6, score__lte=9)
         .order_by("score")
         .select_related("word")[:per_group]
     )
@@ -51,7 +60,7 @@ def get_session_words(user):
     all_seen_ids = set(scored.keys())
     needed_new = session_size - len(g_unknown) - len(g_learning) - len(g_good)
     g_new = list(
-        Word.objects.exclude(id__in=all_seen_ids).order_by("?")[:needed_new]
+        allowed_words.exclude(id__in=all_seen_ids).order_by("?")[:needed_new]
     )
 
     session = g_unknown + g_learning + g_good + g_new
@@ -60,7 +69,7 @@ def get_session_words(user):
     if len(session) < session_size:
         extra_ids = used_ids | {w.id for w in g_new}
         extra = list(
-            Word.objects.exclude(id__in=extra_ids).order_by("?")[: session_size - len(session)]
+            allowed_words.exclude(id__in=extra_ids).order_by("?")[: session_size - len(session)]
         )
         session += extra
 

@@ -34,7 +34,7 @@ CONTRACTION_MAP = {
     "you're": "you are", "youre": "you are",
     "he's": "he is", "hes": "he is",
     "she's": "she is", "shes": "she is",
-    "it's": "it is", "its": "it is",
+    "it's": "it is",  # "its" bilerek yok: iyelik sifati
     "we're": "we are",
     "they're": "they are", "theyre": "they are",
     "isn't": "is not", "isnt": "is not",
@@ -52,7 +52,7 @@ CONTRACTION_MAP = {
     "won't": "will not", "wont": "will not",
     "wouldn't": "would not", "wouldnt": "would not",
     "shouldn't": "should not", "shouldnt": "should not",
-    "let's": "let us", "lets": "let us",
+    "let's": "let us",  # "lets" bilerek yok: "let" fiilinin cekimi
 }
 
 
@@ -61,40 +61,25 @@ def _normalize(text: str) -> str:
     text = text.lower().strip()
     text = text.replace("’", "'").replace("`", "'")
 
-    words = text.split()
+    # Bastaki/sondaki noktalama kisaltma eslesmesini bozmasin ("can't." -> "can't")
+    words = [w.strip(".,!?;:\"()“”…") for w in text.split()]
     expanded_words = [CONTRACTION_MAP.get(w, w) for w in words]
     text = " ".join(expanded_words)
 
     text = unicodedata.normalize("NFKD", text)
     text = "".join(c for c in text if not unicodedata.combining(c))
+    text = text.replace("ı", "i")  # NFKD "ı" harfini ayristirmaz; "I".lower() ise "i" verir
 
     text = re.sub(r"[^\w\s]", "", text)
     text = re.sub(r"\s+", " ", text).strip()
     return text
 
 
-def _levenshtein(s1: str, s2: str) -> int:
-    """Levenshtein edit distance."""
-    if abs(len(s1) - len(s2)) > 1:
-        return 999
-    if s1 == s2:
-        return 0
-    dp = list(range(len(s2) + 1))
-    for i, c1 in enumerate(s1):
-        new_dp = [i + 1] * (len(s2) + 1)
-        for j, c2 in enumerate(s2):
-            cost = 0 if c1 == c2 else 1
-            new_dp[j + 1] = min(dp[j + 1] + 1, new_dp[j] + 1, dp[j] + cost)
-        dp = new_dp
-    return dp[len(s2)]
-
-
 def _local_evaluate(user_translation: str, reference_translation: str) -> Optional[Dict[str, Any]]:
     """
-    Kelime bazli hassas lokal kontrol:
-    - Tam eslesme veya contraction ile eslesme -> Dogru.
-    - Tek harf typo (kelime >= 4 harf, son ek degisimi degil, lev == 1) -> Dogru.
-    - Diger tum durumlarda None doner ve Gemini'ye birakir.
+    Lokal kontrol: normalizasyon sonrasi tam eslesme -> Dogru, aksi halde None.
+    Tek harf farki bilerek tolere edilmez: these/those, want/went, live/love gibi
+    ciftler yazim hatasindan ayirt edilemez. Karar kullaniciya veya Gemini'ye kalir.
     """
     norm_user = _normalize(user_translation)
     norm_ref = _normalize(reference_translation)
@@ -110,26 +95,6 @@ def _local_evaluate(user_translation: str, reference_translation: str) -> Option
             "correct_translation": reference_translation,
             "_source": "local_exact",
         }
-
-    user_words = norm_user.split()
-    ref_words = norm_ref.split()
-
-    if len(user_words) == len(ref_words):
-        diff_indices = [i for i in range(len(user_words)) if user_words[i] != ref_words[i]]
-        if len(diff_indices) == 1:
-            idx = diff_indices[0]
-            uw = user_words[idx]
-            rw = ref_words[idx]
-
-            if len(uw) >= 4 and len(rw) >= 4 and uw[-1] == rw[-1]:
-                if _levenshtein(uw, rw) == 1:
-                    return {
-                        "result": "correct",
-                        "score_delta": 1,
-                        "feedback": "Dogru!",
-                        "correct_translation": reference_translation,
-                        "_source": "local_typo",
-                    }
 
     return None
 

@@ -1,4 +1,5 @@
 import random
+from django.db.models import Count
 from rest_framework import status
 from rest_framework.views import APIView
 from rest_framework.response import Response
@@ -25,7 +26,7 @@ class GrammarTopicsView(APIView):
 
     def get(self, request):
         level = request.query_params.get("level")
-        qs = GrammarTopic.objects.all()
+        qs = GrammarTopic.objects.annotate(question_total=Count("questions"))
         if level:
             qs = qs.filter(level=level.upper())
 
@@ -43,7 +44,7 @@ class GrammarTopicsView(APIView):
 class GrammarSessionStartView(APIView):
     """
     Seçilen tek bir gramer konusundan soru oturumu başlatır.
-    Önce DB havuzuna bakar (<2 doğru olanlar), eksik kalırsa Gemini ile yeni soru üretir.
+    Soru sayısı DB havuzuyla sınırlıdır; Gemini yalnızca konunun hiç sorusu yoksa kullanılır.
     """
     permission_classes = [IsAuthenticated]
 
@@ -90,9 +91,8 @@ class GrammarSessionStartView(APIView):
                     if len(selected_questions) >= question_count:
                         break
 
-        # 4. Hala soru yoksa (DB bos ise) Gemini ile üret
-        needed_count = question_count - len(selected_questions)
-        if needed_count > 0:
+        # 4. Konunun hiç sorusu yoksa Gemini ile üret
+        if not selected_questions:
             topic_dict = {
                 "code": topic.code,
                 "title": topic.title,
@@ -104,7 +104,7 @@ class GrammarSessionStartView(APIView):
                 ai_generated = generate_grammar_questions(
                     topic=topic_dict,
                     level=topic.level,
-                    count=needed_count,
+                    count=question_count,
                 )
 
                 for item in ai_generated:

@@ -5,6 +5,7 @@ from .models import GrammarTopic, GrammarQuestion, UserGrammarScore, UserQuestio
 class GrammarTopicSerializer(serializers.ModelSerializer):
     user_score = serializers.SerializerMethodField()
     user_stage = serializers.SerializerMethodField()
+    question_total = serializers.IntegerField(read_only=True)
 
     class Meta:
         model = GrammarTopic
@@ -18,6 +19,7 @@ class GrammarTopicSerializer(serializers.ModelSerializer):
             "order",
             "user_score",
             "user_stage",
+            "question_total",
         ]
 
     def get_user_score(self, obj):

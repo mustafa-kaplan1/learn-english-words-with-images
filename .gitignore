@@ -76,4 +76,4 @@ backend/image_cache/
 *.tmp
 
 *plan*.txt
-test*.py
+/test*.py

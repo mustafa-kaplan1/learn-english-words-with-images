@@ -199,6 +199,11 @@ export default function Grammar() {
 
   const selectedTopicObj = topics.find((t) => t.id === selectedTopicId);
 
+  // Soru sayısı, seçilen konunun havuzundaki soru sayısını aşamaz
+  const maxCount = Math.min(selectedTopicObj?.question_total || 15, 15);
+  const countOptions = [...QUESTION_COUNTS.filter((c) => c < maxCount), maxCount];
+  const effectiveCount = countOptions.includes(questionCount) ? questionCount : maxCount;
+
   /* ────────────────────────── 1. MOD: TEK KONU SEÇİMİ ────────────────────────── */
   if (mode === "select") {
     return (
@@ -242,10 +247,10 @@ export default function Grammar() {
             </span>
             <select
               className="gm-select-count"
-              value={questionCount}
+              value={effectiveCount}
               onChange={(e) => setQuestionCount(Number(e.target.value))}
             >
-              {QUESTION_COUNTS.map((c) => (
+              {countOptions.map((c) => (
                 <option key={c} value={c}>{c} Soru</option>
               ))}
             </select>
@@ -296,7 +301,7 @@ export default function Grammar() {
           <div>
             <div style={{ fontSize: "0.9rem", color: "var(--text-muted)" }}>
               {selectedTopicObj
-                ? `${selectedTopicObj.level} seviyesinde ${questionCount} çeviri sorusu sorulacak.`
+                ? `${selectedTopicObj.level} seviyesinde ${effectiveCount} çeviri sorusu sorulacak.`
                 : "Başlamak için lütfen yukarıdan bir konu seçin."}
             </div>
           </div>
